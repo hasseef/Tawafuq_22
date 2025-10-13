@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Tawāfuq — EN</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0EA5A8"/>
+  <script defer src="https://cdn.tailwindcss.com"></script>
+  <style>
+:root{
+  --brand:#0EA5A8; --brand-dk:#0B7C7E; --sand:#E7D7C9; --accent:#8B5CF6;
+  --brand-50:#ECFEFF; --brand-100:#CFFAFE; --brand-700:#0B7C7E;
+  --success:#16A34A; --warn:#EAB308; --danger:#DC2626;
+}
+.bg-brand{ background: var(--brand); }
+.text-brand{ color: var(--brand); }
+.text-brand-dk{ color: var(--brand-dk); }
+.bg-sand{ background: var(--sand); }
+.badge{ display:inline-block; padding:.25rem .5rem; border:1px solid #e5e7eb; border-radius:.5rem; font-size:.75rem }
+.card{ background:#fff; border:1px solid #e5e7eb; border-radius:1rem; padding:1rem }
+.btn{ padding:.5rem 1rem; border-radius:.75rem }
+.btn-brand{ background:var(--brand); color:#fff; }
+.btn-ghost{ background:#f3f4f6; }
+.text-success{ color:var(--success); }
+.text-warn{ color:var(--warn); }
+.text-danger{ color:var(--danger); }
+@media print{
+  header, aside, nav, #about, #accounts, #subs, #sponsor, #support, #kpis, #test .grid, #advisors-admin, #bookings, #governance, #policies, #terms, footer { display:none !important; }
+  #resultsArea{ display:block !important; }
+  #resultsArea .badge{ border:1px solid #000 !important; }
+  body{ background:#fff; }
+}
+</style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <header class="bg-white border-b">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="text-xl font-bold text-brand-dk">Tawāfuq</div>
+      <nav class="text-sm"><a href="index.html" class="px-3 py-1 border rounded-lg hover:bg-gray-50">Arabic</a></nav>
+    </div>
+  </header>
+  <main class="max-w-4xl mx-auto px-4 py-6 space-y-6">
+    <section class="card"><h2 class="text-lg font-bold mb-2">About</h2><p>English demo page.</p></section>
+    <footer class="text-xs text-gray-600 py-6">© Talbiya R&D</footer>
+  </main>
+  <script> if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js'));} </script>
+</body>
+</html>
